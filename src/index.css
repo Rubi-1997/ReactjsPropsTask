@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body{
+  /* background-color: black; */
+}
+
+.box_border{
+  border: 2px solid;
+  border-image:linear-gradient(45deg,red,blue) 10;
+}
+
